@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhaalu's Notice Period Countdown</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="title">⏳ Bhaalu's Countdown ⏳</h1>
+            <p class="subtitle">The final Era of Bhaalu</p>
+        </div>
+
+        <!-- Live Clock -->
+        <div class="clock-section">
+            <div class="photo-orbit" id="photo-orbit">
+                <!-- Rotating photos will be added here -->
+            </div>
+            <div class="clock">
+                <div class="clock-face">
+                    <div class="hand hour-hand"></div>
+                    <div class="hand minute-hand"></div>
+                    <div class="hand second-hand"></div>
+                    <div class="center-dot"></div>
+                </div>
+            </div>
+            <div class="current-time" id="current-time">--:--:-- --</div>
+        </div>
+
+        <!-- Countdown Timer -->
+        <div class="countdown-section">
+            <div class="countdown-box">
+                <div class="countdown-item">
+                    <div class="countdown-number" id="days">00</div>
+                    <div class="countdown-label">DAYS</div>
+                </div>
+                <div class="separator">:</div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="hours">00</div>
+                    <div class="countdown-label">HOURS</div>
+                </div>
+                <div class="separator">:</div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="minutes">00</div>
+                    <div class="countdown-label">MINUTES</div>
+                </div>
+                <div class="separator">:</div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="seconds">00</div>
+                    <div class="countdown-label">SECONDS</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Status Message -->
+        <div class="status-message" id="status-message">
+            <p>Get ready for the big day! 🎉</p>
+        </div>
+
+        <!-- Resignation Date Info -->
+        <div class="info-section">
+            <div class="info-card">
+                <h3>📅 Resignation Date</h3>
+                <p>March 26, 2026</p>
+            </div>
+            <div class="info-card">
+                <h3>🎊 Freedom Day</h3>
+                <p>May 26, 2026</p>
+            </div>
+            <div class="info-card">
+                <h3>⏱️ Notice Period</h3>
+                <p>2 Months</p>
+            </div>
+        </div>
+
+        <!-- Celebration Message -->
+        <div class="celebration" id="celebration"></div>
+
+        <!-- Footer -->
+        <footer>
+            <p>🚀 No one will miss you 🌟</p>
+        </footer>
+    </div>
+
+    <!-- Confetti Animation (when time runs out) -->
+    <div class="confetti-container" id="confetti-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
